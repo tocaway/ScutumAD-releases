@@ -1,11 +1,11 @@
 {
-  "version": "3.0.8",
-  "published": "2026-11-04T20:07:52.081Z",
-  "file": "versions/ScutumAD-3.0.8.zip",
-  "size": 4047188,
-  "sha256": "9e814193945d45789b907075b6e759c718388bc9187d5157166dbd1009077d9b",
-  "signature": "zMugdklvbdcKUR84n650B/Etwthgf+pQuK1GUkaVW62OZO8UmopS/nVIIPvHflLXAtbFGFtoBF3Fe6iLWmVLAQ==",
+  "version": "3.0.9",
+  "published": "2026-12-01T13:22:30.996Z",
+  "file": "versions/ScutumAD-3.0.9.zip",
+  "size": 4047999,
+  "sha256": "6b770ba0a8f6ae69e531379af9965a6a61e6baccbf1f8b40e1c15d917a501bd3",
+  "signature": "UKD81WzQUkG4Eh9miJefl2wLXEithun/dCxyX+gNfKNX5Pbfb8aKd6RMEHzeTrlzl987kxHPn/171nspSfbcAw==",
   "notes": [
-    "3.0.8: la ventana de actualización se abre arriba a la derecha"
+    "3.0.9: arreglos del grupo 1 de la auditoría del 22/11"
   ]
 }
